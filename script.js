@@ -46,25 +46,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
   sections.forEach((sec) => observer.observe(sec));
 
-  // 4. One-Click Copy Buttons in Contacts
-  document.querySelectorAll(".copy-pill").forEach((btn) => {
-    btn.addEventListener("click", async () => {
-      const value = btn.dataset.copy;
-      if (!value) return;
+  // 4. Gallery Lightbox Modal
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxClose = document.getElementById("lightbox-close");
 
-      try {
-        await navigator.clipboard.writeText(value);
-        const prev = btn.textContent;
-        btn.textContent = "Copied!";
-        btn.classList.add("copied");
-        setTimeout(() => {
-          btn.textContent = prev;
-          btn.classList.remove("copied");
-        }, 1600);
-      } catch {
-        btn.textContent = "Error";
-      }
+  document.querySelectorAll(".gallery-img").forEach((img) => {
+    img.addEventListener("click", () => {
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.remove("hidden");
     });
+  });
+
+  function closeLightbox() {
+    lightbox.classList.add("hidden");
+    lightboxImg.src = "";
+  }
+
+  lightboxClose?.addEventListener("click", closeLightbox);
+  lightbox?.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !lightbox.classList.contains("hidden")) {
+      closeLightbox();
+    }
   });
 
   // 5. Interactive Cursor-Reactive Dot Matrix Background
