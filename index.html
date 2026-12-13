@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renazo Reyes — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Interactive Dot-Grid Canvas -->
+  <canvas id="dot-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top Floating Pill Navbar -->
+  <header class="top-nav-wrap">
+    <nav class="floating-nav" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>Renazo.</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home" class="nav-item active" data-section="home">HOME</a>
+        <a href="#about" class="nav-item" data-section="about">ABOUT</a>
+        <a href="#contacts" class="nav-item" data-section="contacts">CONTACTS</a>
+      </div>
+
+      <button type="button" id="theme-switch" class="theme-pill" aria-label="Switch color mode">
+        <span id="theme-label">Dark</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <!-- ==================== HOME SECTION ==================== -->
+    <section id="home" class="section-block">
+      <div class="bento-hero">
+        <!-- Main Introduction Tile -->
+        <article class="bento-card hero-main-card">
+          <div class="status-pill">
+            <span class="pulse-ring"></span>
+            <span>BSIT Student • Urdaneta City University</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Hi, I’m <span class="serif-italic">Renazo Reyes.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Hi! I'm Renazo Reyes. I'm an easygoing, positive person who loves learning new things and picking up new skills. Right now, I'm taking up BS in Information Technology at Urdaneta City University while raising my own family and our lovely firstborn son. I'm always open to new experiences and challenges that help me grow.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contacts" class="btn-primary">Get in Touch</a>
+            <a href="#about" class="btn-outline">Education &amp; Background</a>
+          </div>
+        </article>
+
+        <!-- Portrait & Quick Facts Column -->
+        <div class="hero-side-stack">
+          <div class="bento-card portrait-card">
+            <img
+              src="renazo.jpg"
+              alt="Renazo Reyes"
+              class="portrait-img"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x680/EAE3D9/1C1917?text=Renazo+Reyes';"
+            />
+            <div class="portrait-caption">
+              <span>Also known as</span>
+              <strong>ren, renren</strong>
+            </div>
+          </div>
+
+          <div class="bento-card location-card">
+            <span class="mini-label">BASED IN</span>
+            <p class="location-text">Camanang zone 1, Urdaneta Pangasinan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section-block">
+      <div class="section-heading-row">
+        <div>
+          <span class="mini-label">ABOUT ME</span>
+          <h2 class="section-heading">Education &amp; <span class="serif-italic">Achievements</span></h2>
+        </div>
+        <p class="section-subnote">Academic milestones &amp; athletics</p>
+      </div>
+
+      <!-- Quick Identity Strip -->
+      <div class="identity-strip">
+        <div class="strip-item">
+          <span class="mini-label">FULL NAME</span>
+          <p>Renazo Reyes</p>
+        </div>
+        <div class="strip-item">
+          <span class="mini-label">NICKNAMES</span>
+          <p>ren, renren</p>
+        </div>
+        <div class="strip-item">
+          <span class="mini-label">HOMETOWN</span>
+          <p>Camanang zone 1, Urdaneta Pangasinan</p>
+        </div>
+      </div>
+
+      <!-- Education Timeline Cards -->
+      <div class="timeline-grid">
+        <article class="bento-card edu-item featured-edu">
+          <div class="edu-top">
+            <span class="edu-tag">COLLEGE • CURRENT</span>
+            <span class="edu-step">01</span>
+          </div>
+          <h3 class="edu-title">Bachelor of Science in Information Technology</h3>
+          <p class="edu-place">Urdaneta City University</p>
+        </article>
+
+        <article class="bento-card edu-item">
+          <div class="edu-top">
+            <span class="edu-tag">SENIOR HIGH SCHOOL</span>
+            <span class="edu-step">02</span>
+          </div>
+          <h3 class="edu-title">Camabu National high school</h3>
+          <div class="achievement-badge">
+            <span>★ Sports running Csdam</span>
+          </div>
+        </article>
+
+        <article class="bento-card edu-item">
+          <div class="edu-top">
+            <span class="edu-tag">JUNIOR HIGH SCHOOL</span>
+            <span class="edu-step">03</span>
+          </div>
+          <h3 class="edu-title">Camabu national high school</h3>
+          <p class="edu-place">Secondary Education</p>
+        </article>
+
+        <article class="bento-card edu-item">
+          <div class="edu-top">
+            <span class="edu-tag">ELEMENTARY</span>
+            <span class="edu-step">04</span>
+          </div>
+          <h3 class="edu-title">Camanang elementary school</h3>
+          <p class="edu-place">Primary Education</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACTS SECTION ==================== -->
+    <section id="contacts" class="section-block">
+      <div class="bento-card contact-banner">
+        <div class="contact-intro">
+          <span class="mini-label">CONTACTS</span>
+          <h2 class="section-heading">Let’s <span class="serif-italic">connect.</span></h2>
+          <p class="hero-lead">
+            Reach out anytime via phone or email—I’m always open to new conversations, opportunities, and learning experiences.
+          </p>
+        </div>
+
+        <div class="contact-cards-stack">
+          <!-- Phone -->
+          <div class="contact-row-card">
+            <div>
+              <span class="mini-label">CONTACT NUMBER</span>
+              <a href="tel:09152623429" class="contact-big-link">09152623429</a>
+            </div>
+            <button type="button" class="copy-pill" data-copy="09152623429">Copy</button>
+          </div>
+
+          <!-- Email -->
+          <div class="contact-row-card">
+            <div>
+              <span class="mini-label">EMAIL</span>
+              <a href="mailto:pamjakee01@gmail.com" class="contact-big-link">pamjakee01@gmail.com</a>
+            </div>
+            <button type="button" class="copy-pill" data-copy="pamjakee01@gmail.com">Copy</button>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-row-card">
+            <div>
+              <span class="mini-label">BASED IN</span>
+              <p class="contact-big-link">Camanang zone 1, Urdaneta Pangasinan</p>
+            </div>
+            <button type="button" class="copy-pill" data-copy="Camanang zone 1, Urdaneta Pangasinan">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Renazo Reyes • Urdaneta City, Pangasinan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
